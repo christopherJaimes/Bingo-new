@@ -1,0 +1,34 @@
+body {
+  font-family: "Lobster Two", sans-serif;
+  background-image: url(../img/Fondo-de-pantalla-blanco.png);
+  color: #000;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+
+h1 {
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.bingo-board {
+  display: grid;
+  grid-template-columns: repeat(5, 80px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
